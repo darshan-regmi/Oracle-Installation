@@ -47,3 +47,7 @@ yarn.lock
 *.log
 *.tmp
 *.swp
+# cloudflare
+.open-next
+.wrangler
+.dev.vars*
